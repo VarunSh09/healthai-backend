@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 uploads/
 instance/
+
+
+
+postgresql://neondb_owner:npg_B93AWkYxfzqD@ep-sweet-grass-aqx367if.c-8.us-east-1.aws.neon.tech/neondb?sslmode=require
